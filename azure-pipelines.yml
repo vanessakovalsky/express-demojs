@@ -5,7 +5,17 @@ trigger:
     - feature/*
   paths:
     include:
-    - node-sample/**
+    - WebApiSample/** # ou node-sample/**
+    exclude:
+    - '*.md'
+
+pr:
+  branches:
+    include:
+    - main
+  paths:
+    include:
+    - WebApiSample/** # ou node-sample/**
     exclude:
     - '*.md'
 
